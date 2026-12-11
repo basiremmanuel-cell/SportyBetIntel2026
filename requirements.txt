@@ -3,3 +3,7 @@ flask
 requests
 python-telegram-bot==21.10
 
+Flask
+gunicorn
+requests
+2

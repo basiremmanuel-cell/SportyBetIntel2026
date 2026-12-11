@@ -73,3 +73,8 @@ if BOT_TOKEN and os.getenv("RENDER_EXTERNAL_URL"):
         )
     except requests.RequestException:
         pass
+if __name__ == "__main__":
+    app.run(
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", 10000))
+    )
